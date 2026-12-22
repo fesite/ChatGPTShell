@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#0F766E</color>
+    <color name="accent_pressed">#0B5F58</color>
+    <color name="accent_soft">#E6F4F1</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="background">#F5F7F6</color>
+    <color name="text_primary">#101828</color>
+    <color name="text_secondary">#667085</color>
+    <color name="text_tertiary">#98A2B3</color>
+    <color name="divider">#E7EAE8</color>
+    <color name="card_border">#E4E7EC</color>
+    <color name="input_fill">#F9FAFB</color>
+    <color name="input_stroke">#D0D5DD</color>
+    <color name="icon">#1D2939</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+</resources>

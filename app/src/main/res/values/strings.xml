@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChatGPT 套壳</string>
+    <string name="home_title">ChatGPT</string>
+
+    <string name="back">返回</string>
+    <string name="refresh">刷新</string>
+    <string name="settings">设置</string>
+    <string name="loading">正在加载…</string>
+    <string name="error_title">无法打开页面</string>
+    <string name="retry">重试</string>
+    <string name="proxy_settings">代理设置</string>
+    <string name="choose_file">选择文件</string>
+    <string name="external_link_error">未找到可处理此链接的应用</string>
+
+    <string name="settings_title">设置</string>
+    <string name="network_proxy">网络代理</string>
+    <string name="enable_proxy">启用代理</string>
+    <string name="enable_proxy_summary">仅对本应用的网页请求生效</string>
+    <string name="proxy_host_label">代理服务器</string>
+    <string name="proxy_host_hint">127.0.0.1</string>
+    <string name="proxy_port_hint">7890</string>
+    <string name="proxy_scheme_label">代理协议</string>
+    <string name="scheme_http">HTTP</string>
+    <string name="scheme_https">HTTPS</string>
+    <string name="scheme_socks">SOCKS</string>
+    <string name="proxy_username_label">用户名（可选）</string>
+    <string name="proxy_username_hint">代理认证用户名</string>
+    <string name="proxy_password_label">密码（可选）</string>
+    <string name="proxy_password_hint">代理认证密码</string>
+    <string name="proxy_hint">支持 HTTP、HTTPS 和 SOCKS 代理；用户名/密码认证适用于 HTTP/HTTPS 代理和 SOCKS5 代理。</string>
+    <string name="proxy_reload_hint">修改代理后，返回主页会重新加载当前页面。</string>
+    <string name="save_and_apply">保存并应用</string>
+    <string name="host_required">请输入代理服务器地址</string>
+    <string name="host_no_scheme">只填写主机名或 IP，不要包含协议前缀</string>
+    <string name="host_no_port">主机名不要包含端口，请在右侧单独填写端口</string>
+    <string name="host_invalid">请输入有效的主机名或 IP 地址</string>
+    <string name="port_required">请输入端口号</string>
+    <string name="port_invalid">端口范围应为 1–65535</string>
+    <string name="username_required">填写密码时请输入用户名</string>
+    <string name="proxy_saved">代理设置已保存</string>
+    <string name="proxy_off_saved">已关闭代理</string>
+
+    <string name="error_generic">请检查网络或代理设置后重试。</string>
+    <string name="error_host_lookup">无法解析服务器地址</string>
+    <string name="error_connect">无法连接到服务器</string>
+    <string name="error_timeout">连接超时</string>
+    <string name="error_proxy_auth">代理服务器认证失败</string>
+    <string name="error_ssl">安全连接失败</string>
+    <string name="error_unsupported_scheme">不支持的链接</string>
+    <string name="error_unknown">网络请求失败</string>
+    <string name="error_socks_bridge">无法启动本地代理转发</string>
+
+    <string name="proxy_unsupported_title">无法应用代理</string>
+    <string name="proxy_unsupported_message">当前系统的 Android System WebView 不支持应用内代理。请更新系统的 WebView 组件后重试。\n\n为避免代理未生效导致直接联网，已暂停加载页面。</string>
+</resources>
